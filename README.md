@@ -1,31 +1,61 @@
-  MY PERSONAL PORTFOLIO:
-  
-  COMPANY - CODTECH IT SOLUTION
-  NAME -  ABHAY RAJ SINGH CHOUHAN
-  INTERN ID - CT04DH2270
-  DOMAIN - FRONTEND WEB DEVELOPMENT
-  DURATION - 4 WEEKS
-  MENTOR - NEELA SANTOSH KUMAR
+# Abhay Raj Singh Chouhan — Developer Portfolio
 
-  DESCRIPTION ABOUT MY PROJECT - This is a responsive, single-page portfolio website built using HTML and CSS. It serves as a personal web presence for developers                                 to showcase their skills, projects, education
+Modern dark-themed developer portfolio built with **React**, **Vite**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide React**.
 
-  KEY FEATURES :
+## Features
 
- Responsive Design:
-   Works perfectly on desktops, tablets, and smartphones.
+- **Responsive Dark Design**: Obsidian aesthetic inspired by Linear and Vercel with subtle architectural grid, ambient radial glow, glassmorphism, and spotlight hover cards.
+- **Smooth Motion**: Framer Motion scroll reveals, staggered card entrances, magnetic CTA buttons, scroll-linked experience timeline, and full `prefers-reduced-motion` support.
+- **Modular Content Architecture**: All portfolio data lives in `src/data/portfolioData.js` for effortless updates.
+- **Project Showcase**: Category filter tabs, asymmetric featured & compact cards, custom coded miniature UI previews, and direct GitHub / Live Demo links.
+- **Direct Contact & Resume**: One-click email copy, pre-filled Gmail / `mailto:` redirects, and direct PDF resume download/view.
 
- Navigation Bar:
-Smooth-scroll navigation to different sections like Home, About, Projects, Skills, and Contact.
+## Project Structure
 
- Project Showcase:
- Displays real or sample projects with titles, descriptions, and optional GitHub or live demo links.
+```text
+public/
+  Abhay_Raj_Singh_Chouhan_Resume.pdf
+src/
+  assets/
+  components/
+    ui/
+      MagneticButton.jsx
+      ResumeModal.jsx
+      SectionHeading.jsx
+      SpotlightCard.jsx
+    About.jsx
+    Achievements.jsx
+    Contact.jsx
+    Experience.jsx
+    Footer.jsx
+    Hero.jsx
+    HeroVisual.jsx
+    Navbar.jsx
+    ProjectPreview.jsx
+    Projects.jsx
+    Skills.jsx
+  data/
+    portfolioData.js
+  App.jsx
+  index.css
+  main.jsx
+```
 
- Skills Section:
-Highlights technical skills like C, C++, DSA, HTML, CSS, JavaScript, Python, MySQL, etc.
+## Customization
 
-Contact Form (Static or Mailto):
+- **Portfolio Content & Links**: Edit `src/data/portfolioData.js`
+- **Resume PDF**: Replace `public/Abhay_Raj_Singh_Chouhan_Resume.pdf` (and update `resumeUrl` / `resumeFileName` in `src/data/portfolioData.js` if renamed)
 
+## Local Development
 
+```bash
+npm install
+npm run dev
+```
 
+## Production Build
 
-![image alt](https://github.com/satyam427/portfolio-/blob/379f3e3bd7f9a66b5deb2f97f2967528ce586af5/Screenshot_3-8-2025_182243_127.0.0.1.jpeg)
+```bash
+npm run build
+npm run preview
+```
